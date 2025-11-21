@@ -8,7 +8,7 @@
 ### Education
 
 - Master of Computer Science @ **University of Illinois at Urbana-Champagin**   
-- Bachelor of Computer Science and Statistics @ **National Cheng Kung University**
+- Bachelor of Computer Science and Statistics @ National Cheng Kung University
 
 ---
 
